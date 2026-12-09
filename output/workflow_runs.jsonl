@@ -4727,3 +4727,4 @@
 {"job_count": 0, "run_attempt": "1", "run_id": "48310440089", "timestamp": "2026-12-09T13:19:17Z", "workflow": "linkedin"}
 {"job_count": 1, "run_attempt": "1", "run_id": "48310719343", "timestamp": "2026-12-09T13:19:46Z", "workflow": "indeed"}
 {"job_count": 1, "run_attempt": "1", "run_id": "48314567132", "timestamp": "2026-12-09T13:39:04Z", "workflow": "indeed"}
+{"job_count": 0, "run_attempt": "1", "run_id": "48328785880", "timestamp": "2026-12-09T14:54:38Z", "workflow": "linkedin"}
