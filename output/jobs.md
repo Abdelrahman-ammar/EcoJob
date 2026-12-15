@@ -1,5 +1,5 @@
 # 🏛 Priority Employers — Egypt Finance Roles
-*Last updated: 2026-12-14 19:02 UTC*
+*Last updated: 2026-12-15 22:56 UTC*
 
 **0 new role(s)** since last run · 0 total in last 24h
 
