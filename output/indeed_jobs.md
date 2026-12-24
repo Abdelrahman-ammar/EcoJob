@@ -1,9 +1,6 @@
 # 🟦 Indeed — Egypt Finance Roles
-*Last updated: 2026-12-24 20:48 UTC*
+*Last updated: 2026-12-24 20:52 UTC*
 
-**1 new role(s)** since last run · 1 total in last 24h
+**0 new role(s)** since last run · 1 total in last 24h
 
-### [Private Banking Key Clients Portfolio Manager](https://eg.indeed.com/viewjob?jk=f031f6a58c8873d9) — EGBank
-- 📍 **Location:** القاهرة, C, Egypt
-- **Work mode:** On-site
-- 🕒 **Posted:** 2026-12-24
+No new roles since the last run.
