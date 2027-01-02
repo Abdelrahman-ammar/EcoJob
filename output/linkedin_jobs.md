@@ -1,5 +1,5 @@
 # 🔥 LinkedIn — Egypt Finance Roles
-*Last updated: 2027-01-02 20:03 UTC*
+*Last updated: 2027-01-02 20:15 UTC*
 
 **0 new role(s)** since last run · 0 total in last 1h
 
